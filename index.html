@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamie Johnson — Portfolio</title>
+  <meta name="description" content="Portfolio of Lamie Johnson — IT & Cybersecurity">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="container nav">
+    <a class="brand" href="#top">Lamie Johnson</a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero container">
+    <h1>Hi, I'm <span class="accent">Lamie Johnson</span>.</h1>
+    <p>IT and Cybersecurity professional with hands-on experience in system administration, networking, and security across Windows and Linux environments. Pursuing a B.S. in Information Technology with an A.A.S. in Cybersecurity. Skilled in building and managing Cisco lab networks, configuring Windows Server AD/DHCP, and deploying tools like Security Onion and pfSense. Developed a Python-based attendance tracking system in operational use, combining technical expertise with proven leadership to deliver reliable, mission-ready solutions.</p>
+    <div class="cta-row">
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn btn-outline" href="assets/Lamie_Johnson_Resume.pdf" target="_blank">Download Resume (PDF)</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/your-github-username" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/johnsonl" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:lamitino2@gmail.com" rel="noopener">lamitino2@gmail.com</a>
+    </div>
+  </section>
+
+  <section id="projects" class="container section">
+    <h2>Featured Projects</h2>
+    <div class="grid" id="project-grid"></div>
+    <script>
+      const projects = [
+  {
+    "title": "Soldier Attendance Tracker (Python)",
+    "description": "Operational web app for platoon sign‑in/out with persistent logs and a real‑time dashboard.",
+    "tech": [
+      "Python",
+      "Flask/FastAPI",
+      "SQLite/Postgres",
+      "Bootstrap"
+    ],
+    "link": "https://github.com/your-github-username/soldier-attendance",
+    "image": "assets/project1.png"
+  },
+  {
+    "title": "Cisco Home/Platoon Lab",
+    "description": "Routers, switches, VLANs, DHCP/DNS, and AD domain; hardened baseline and monitoring.",
+    "tech": [
+      "Cisco IOS",
+      "VLANs",
+      "SNMPv3",
+      "Ansible (optional)"
+    ],
+    "link": "#",
+    "image": "assets/project2.png"
+  },
+  {
+    "title": "Security Onion + pfSense Monitoring",
+    "description": "SOC-in-a-box lab: log ingestion, IDS/IPS alerts, PCAP, dashboards, and detection tuning.",
+    "tech": [
+      "Security Onion",
+      "Zeek",
+      "Suricata",
+      "Elastic"
+    ],
+    "link": "#",
+    "image": "assets/project3.png"
+  }
+];
+    </script>
+  </section>
+
+  <section id="experience" class="container section">
+    <h2>Experience</h2>
+    <ul class="timeline">
+      <li><h3>Manufacturing Technician — Alcon</h3><p class='muted'>Johns Creek, GA • Mar 2022 – Present</p><ul><li>Executed system installations, component replacements, and reboots supporting regulated production environments.</li><li>Conducted visual inspections and preventive diagnostics, resolving physical-layer issues across mechanical systems.</li><li>Documented actions to ensure compliance with SOPs and safety regulations; coordinated repairs with engineers and facilities.</li><li>Maintained work orders and escalation timelines; partnered with IT to troubleshoot equipment faults affecting data collection.</li><li>Assisted decommissioning of legacy systems in line with disposal and reporting protocols.</li></ul></li><li><h3>12N Horizontal Construction Engineer (Sergeant) — Georgia Army National Guard</h3><p class='muted'>Augusta, GA • Jul 2016 – Present</p><ul><li>Installed structured cabling, mounted equipment, and set up network channels in field environments.</li><li>Led mission-critical site readiness, fault response, hardware staging, and documentation.</li><li>Ensured compliance with safety standards; escorted third-party personnel and enforced facility protocols.</li><li>Supported setup/relocation of communications hardware under tight deadlines; documented equipment changes and field repairs.</li></ul></li><li><h3>IT Support & Inventory Technician — Mobis Parts America</h3><p class='muted'>— • Jun 2017 – Mar 2022</p><ul><li>Tracked components using barcode systems; resolved physical/data mismatches and maintained asset lifecycle accuracy.</li><li>Assisted with desktop setups, local networking issues, and hardware configuration; supported junior techs with system checks.</li><li>Logged break/fix issues and escalations; produced end‑of‑shift summaries for handoffs.</li></ul></li>
+    </ul>
+  </section>
+
+  <section id="skills" class="container section">
+    <h2>Skills</h2>
+    <h3>Technical</h3>
+    <div class="chip-row">
+      <span class='chip'>Windows & Linux Administration</span><span class='chip'>Active Directory & Group Policy</span><span class='chip'>TCP/IP, VLANs & Routing</span><span class='chip'>Firewall/VPN (pfSense, Windows Firewall, ufw/iptables)</span><span class='chip'>Virtualization (VMware, Hyper‑V)</span><span class='chip'>PowerShell, Bash & Python</span><span class='chip'>Vulnerability Assessment & IAM</span><span class='chip'>Security Onion, Snort, Zeek</span>
+    </div>
+    <h3 style="margin-top:1rem">Professional</h3>
+    <div class="chip-row">
+      <span class='chip'>Documentation & SOPs</span><span class='chip'>Problem Solving</span><span class='chip'>Project Planning</span><span class='chip'>Team Leadership</span><span class='chip'>Communication</span><span class='chip'>Attention to Detail</span>
+    </div>
+  </section>
+
+  <section id="education" class="container section">
+    <h2>Education & Certifications</h2>
+    <ul>
+      <li><strong>B.S. Information Technology</strong> — Grand Canyon University, Phoenix, AZ (Dec 2026)</li><li><strong>A.A.S. Cybersecurity</strong> — Gwinnett Technical College, Lawrenceville, GA (Jan 2025)</li>
+    </ul>
+    <p><strong>Certifications:</strong> CompTIA Network+ (2025), CompTIA Security+ (2023), ISC2 Certified in Cybersecurity (CC) (2023), Cyber & Network Security — Georgia Institute of Technology (2023).</p>
+  </section>
+
+  <section id="contact" class="container section">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:lamitino2@gmail.com">lamitino2@gmail.com</a></p>
+    <p><strong>Phone:</strong> 614-806-6931</p>
+    <p><strong>Location:</strong> Lithonia, GA</p>
+  </section>
+
+  <section class="container section">
+    <h2>Site Info</h2>
+    <p>This site is a static portfolio hosted on GitHub Pages. Edit project data in <code>index.html</code> under the <code>projects</code> constant.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Lamie Johnson • Built with HTML/CSS/JS • Hosted on GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
